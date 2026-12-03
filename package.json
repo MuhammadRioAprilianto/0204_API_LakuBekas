@@ -1,0 +1,28 @@
+{
+  "name": "lakubekas-backend",
+  "version": "1.0.0",
+  "description": "REST API Laku Bekas - aplikasi jual beli barang bekas (Project Akhir PAM 2026)",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:init": "node database/init.js",
+    "db:seed": "node database/seed.js",
+    "db:reset": "node database/init.js && node database/seed.js",
+    "check": "node --check src/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.5"
+  }
+}
